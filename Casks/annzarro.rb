@@ -1,9 +1,9 @@
 cask "annzarro" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.9.8"
-  sha256 arm:   "416b191b5d64db771d5812d9424052b1a66d3847384c0db28dfadb1fee53d486",
-         intel: "499a8efbf3acba7e9bdbff71f8bf18e20bcde86fc8ff0c0fe34e2740e3c4f127"
+  version "0.9.9"
+  sha256 arm:   "8e274ef60e02a75a058038366d84ad16808c99892b20000fd936d9c515b9bf72",
+         intel: "0997980c735913400425b21afb93b5b13fa5f95f8d1440969f9808a15c7f1061"
 
   url "https://github.com/settylab/annzarro/releases/download/v#{version}/AnnZarro-#{version}-macos-#{arch}.dmg"
   name "AnnZarro"
